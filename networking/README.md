@@ -12,4 +12,5 @@ Networking exercises and labs.
 - [Packet Tracer: Configure Initial Switch Settings](packet-tracer-initial-switch-settings/README.md): verifying the default switch configuration, securing console and privileged access, configuring a MOTD banner and saving the configuration.
 - [Packet Tracer: Subnetting Scenario](packet-tracer-subnetting-scenario/README.md): subnetting 192.168.100.0/24 for four LANs and a WAN link, with the addressing table and device configuration.
 - [Lab: Secure Network Devices](secure-network-devices-lab/README.md): configuring a router and a switch for SSH-only remote management with passwords, login blocking, timeouts and shut down unused ports, done on physical Cisco equipment.
+- [Lab: Configure Basic Router Settings](configure-basic-router-settings/README.md): basic router settings, SSH-only remote access, IPv4 and IPv6 addressing on three interfaces, login blocking and `show` command verification, done on a physical Cisco 4221 router.
 - [Making an Ethernet RJ45 cable end](rj45-ethernet-cable-termination/README.md): stripping, arranging the wires in the T-568B order, crimping an RJ45 plug and testing the cable.
