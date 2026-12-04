@@ -60,6 +60,10 @@ Learn three ways of creating bootable USB media and compare them:
 
 ![Rufus settings](images/15-rufus-ready.jpg)
 
+Rufus copying the ISO files to the drive:
+
+![Rufus copying ISO files](images/15b-rufus-copying-iso-files.jpg)
+
 ### Booting from the USB drive
 
 Press F12 at startup to open the boot menu. The drive appears as **USB HDD: USB SG Flash**.
@@ -71,6 +75,10 @@ The Ubuntu USB drive opens the GRUB menu, and from there the Ubuntu installer st
 ![GRUB menu](images/11-grub-try-or-install.jpg)
 
 ![Ubuntu installer](images/10-ubuntu-installer-language.jpg)
+
+Result: Ubuntu 26.04.1 LTS installed. The welcome screen opens on the first start after the installation.
+
+![Welcome to Ubuntu 26.04.1 LTS](images/10b-ubuntu-installed-welcome.jpg)
 
 ---
 
