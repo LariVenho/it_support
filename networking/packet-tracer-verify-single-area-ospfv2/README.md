@@ -112,10 +112,3 @@ R1 and R2 are connected to R3 with serial point-to-point links, where no designa
 
 **Is a ping from the laptop to PC2 successful?**
 Yes. The new LAN behind R4 can reach the rest of the OSPF network, so the routes for 192.168.11.0/24 are being propagated.
-
-## What this activity shows
-
-- Routes learned from OSPF are marked with `O` in the routing table, and the default route that R2 distributes into OSPF appears as `O*E2` on the other routers.
-- `show ip ospf neighbor` shows the neighbor router IDs and states: `FULL/ -` on point-to-point links and `FULL/DR` or `FULL/BDR` on Ethernet segments.
-- A passive interface does not send OSPF hello packets, so no adjacency can form through it, but its network is still advertised.
-- When a new router is connected to an existing OSPF network, the adjacency, the neighbor state and the learned routes can be checked with the `show` commands before testing end-to-end connectivity with ping.
