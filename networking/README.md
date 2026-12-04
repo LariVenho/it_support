@@ -7,7 +7,7 @@ Networking exercises and labs.
 - [IPv4 subnet calculation](ipv4-subnet-calculation/README.md): network, host and broadcast addresses and subnet counts for six host addresses with different subnet masks.
 - [Packet Tracer: Connect a Router to a LAN](packet-tracer-connect-router-to-lan/README.md): examining, configuring and verifying router interfaces and routing tables, with the Packet Tracer file and topology screenshot.
 - [Packet Tracer: Troubleshoot Default Gateway Issues](packet-tracer-troubleshoot-default-gateway/README.md): finding and fixing IP address, switch address and default gateway problems, with a testing and verification table.
-- [Packet Tracer: Configure Secure Passwords and SSH](packet-tracer-secure-passwords-and-ssh/README.md): securing the administrative access of a router with passwords and SSH, with the Packet Tracer file and topology screenshot.
+- [Packet Tracer: Configure Secure Passwords and SSH](packet-tracer-secure-passwords-and-ssh/README.md): preparing a router and a switch for deployment with encrypted passwords, local users, SSH-only access, login blocking and shut down unused switch ports.
 - [Packet Tracer: Subnet an IPv4 Network](packet-tracer-subnet-ipv4-network/README.md): subnetting 192.168.0.0/24 for two LANs and future expansion, with the addressing table and connectivity tests.
 - [Packet Tracer: Configure Initial Switch Settings](packet-tracer-initial-switch-settings/README.md): verifying the default switch configuration, securing console and privileged access, configuring a MOTD banner and saving the configuration.
 - [Packet Tracer: Subnetting Scenario](packet-tracer-subnetting-scenario/README.md): subnetting 192.168.100.0/24 for four LANs and a WAN link, with the addressing table and device configuration.
