@@ -28,6 +28,8 @@ The branch office network is configured to exchange routes with OSPFv2 in a sing
 | 192.168.1.0/24 | R3 (G0/0), S3, PC3 (192.168.1.3), R4 (G0/0/0, 192.168.1.2) |
 | 192.168.11.0/24 | R4 (G0/0/1), S4, access point, laptop (DHCP) |
 
+The Packet Tracer activity file is [verify-single-area-ospfv2.pka](verify-single-area-ospfv2.pka). It can be opened with Cisco Packet Tracer.
+
 Link addresses from the routing tables and the lab: R1 S0/0/0 172.16.3.1 and R2 S0/0/0 172.16.3.2, R1 S0/0/1 192.168.10.5 and R3 S0/0/0 192.168.10.6, R2 S0/0/1 192.168.10.9 and R3 S0/0/1 192.168.10.10. R2 has the connection to the ISP network, with the ISP router at 64.100.54.5.
 
 A few rows of the addressing table in the original lab document do not match the topology (for example the ISP link and the PC3 address). This README follows the topology and the command output.
